@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freelance Web Developer & SaaS Architect | Premium Portfolio</title>
+  <meta name="description"
+    content="Premium portfolio of a freelance web developer and SaaS architect. Specialized in high-performance web applications, custom CRMs, dashboards, and booking platforms.">
+
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor Follower -->
+  <div class="custom-cursor" id="cursor-outline"></div>
+  <div class="custom-cursor-dot" id="cursor-dot"></div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo" id="preloader-logo">
+        <span>P</span><span>A</span><span>R</span><span>T</span><span>H</span><span>&nbsp;</span><span>D</span><span>A</span><span>S</span><span>A</span><span>L</span><span>A</span><span>N</span><span>I</span><span>Y</span><span>A</span>
+      </div>
+      <div class="preloader-bar">
+        <div class="preloader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo" id="logo-link">
+        PD<span class="logo-dot"></span>
+      </a>
+
+      <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#work" class="nav-item">Work</a></li>
+          <li><a href="#services" class="nav-item">Services</a></li>
+          <li><a href="#process" class="nav-item">Process</a></li>
+          <li><a href="#contact" class="btn-nav-cta">
+              Let's Talk
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="bg-grid"></div>
+      <canvas id="particles-canvas"></canvas>
+      <div class="ambient-light"
+        style="top: -100px; left: 10%; background: radial-gradient(circle, rgba(99, 102, 241, 0.12) 0%, transparent 70%);">
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="live-indicator">
+            <span class="live-indicator-dot"></span>
+            Available for Q3 2026 Projects
+          </div>
+          <p class="developer-name">Freelance Web Developer</p>
+          <h1 class="hero-headline text-reveal">
+            Building Digital <span class="gradient-text">Experiences</span> That Convert
+          </h1>
+          <p class="hero-subtitle">
+            I craft high-performance business websites, intuitive SaaS dashboards, automated booking engines, and custom
+            CRM systems engineered to scale your revenue.
+          </p>
+          <div class="hero-ctas">
+            <a href="#work" class="btn btn-primary magnetic">
+              Explore Case Studies
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic">Start A Project</a>
+          </div>
+        </div>
+
+        <!-- Upgraded Hero IDE Developer Mockup -->
+        <div class="hero-visuals" id="hero-parallax-container">
+          <div class="hero-glow"></div>
+
+          <div class="ide-window" id="ide-workspace-element">
+            <!-- IDE Titlebar -->
+            <div class="ide-titlebar">
+              <div class="ide-controls">
+                <span class="ide-dot ide-dot-red"></span>
+                <span class="ide-dot ide-dot-yellow"></span>
+                <span class="ide-dot ide-dot-green"></span>
+              </div>
+              <div class="ide-title">workspace/developer-profile - VS Code</div>
+            </div>
+
+            <div class="ide-body">
+              <!-- Sidebar File Explorer -->
+              <aside class="ide-sidebar">
+                <div class="ide-sidebar-title">Explorer</div>
+                <ul class="ide-file-tree">
+                  <li class="ide-file-item active" data-file="app">
+                    <span class="ide-file-icon">⚡</span> App.ts
+                  </li>
+                  <li class="ide-file-item" data-file="booking">
+                    <span class="ide-file-icon">📅</span> BookingPlatform.ts
+                  </li>
+                  <li class="ide-file-item" data-file="crm">
+                    <span class="ide-file-icon">🏢</span> CRMSystem.ts
+                  </li>
+                </ul>
+              </aside>
+
+              <!-- Editor Area -->
+              <section class="ide-editor">
+                <!-- Editor Active Tabs -->
+                <div class="ide-tabs">
+                  <div class="ide-tab active" id="ide-tab-label">
+                    <span>⚡</span> <span id="ide-tab-title">App.ts</span>
+                    <span class="ide-tab-close">×</span>
+                  </div>
+                </div>
+
+                <!-- Code Area -->
+                <div class="ide-code-container">
+
+                  <!-- File 1: App.ts -->
+                  <div class="code-block active" id="code-app">
+                    <div class="code-line"><span class="line-number">1</span><span class="line-content"><span
+                          class="code-keyword">import</span> { Platform } <span class="code-keyword">from</span> <span
+                          class="code-string">'./SaaS'</span>;</span></div>
+                    <div class="code-line"><span class="line-number">2</span><span class="line-content"></span></div>
+                    <div class="code-line"><span class="line-number">3</span><span class="line-content"><span
+                          class="code-keyword">const</span> developerProfile = {</span></div>
+                    <div class="code-line"><span class="line-number">4</span><span class="line-content"> name: <span
+                          class="code-string">'Parth Dasalaniya'</span>,</span></div>
+                    <div class="code-line"><span class="line-number">5</span><span class="line-content"> role: <span
+                          class="code-string">'Technical Architect'</span>,</span></div>
+                    <div class="code-line"><span class="line-number">6</span><span class="line-content"> metrics:
+                        {</span></div>
+                    <div class="code-line"><span class="line-number">7</span><span class="line-content">
+                        lighthouseScore: <span class="code-number">100</span>,</span></div>
+                    <div class="code-line"><span class="line-number">8</span><span class="line-content"> pageSpeed:
+                        <span class="code-string">'0.1s'</span>,</span></div>
+                    <div class="code-line"><span class="line-number">9</span><span class="line-content"> conversion:
+                        <span class="code-string">'+140%'</span></span></div>
+                    <div class="code-line"><span class="line-number">10</span><span class="line-content"> },</span>
+                    </div>
+                    <div class="code-line"><span class="line-number">11</span><span class="line-content"> specialties:
+                        [</span></div>
+                    <div class="code-line"><span class="line-number">12</span><span class="line-content"> <span
+                          class="code-string">'Custom CRM Solutions'</span>,</span></div>
+                    <div class="code-line"><span class="line-number">13</span><span class="line-content"> <span
+                          class="code-string">'AI Booking Engines'</span>,</span></div>
+                    <div class="code-line"><span class="line-number">14</span><span class="line-content"> <span
+                          class="code-string">'Interactive Dashboards'</span></span></div>
+                    <div class="code-line"><span class="line-number">15</span><span class="line-content"> ]</span></div>
+                    <div class="code-line"><span class="line-number">16</span><span class="line-content">};</span></div>
+                    <div class="code-line"><span class="line-number">17</span><span class="line-content"></span></div>
+                    <div class="code-line"><span class="line-number">18</span><span class="line-content"><span
+                          class="code-keyword">export default</span> developerProfile;</span></div>
+                  </div>
+
+                  <!-- File 2: BookingPlatform.ts -->
+                  <div class="code-block" id="code-booking">
+                    <div class="code-line"><span class="line-number">1</span><span class="line-content"><span
+                          class="code-keyword">class</span> <span class="code-type">NexusBookingEngine</span> {</span>
+                    </div>
+                    <div class="code-line"><span class="line-number">2</span><span class="line-content"> <span
+                          class="code-keyword">private</span> branches: <span class="code-type">string</span>[] = [<span
+                          class="code-string">'Central'</span>, <span class="code-string">'West'</span>];</span></div>
+                    <div class="code-line"><span class="line-number">3</span><span class="line-content"></span></div>
+                    <div class="code-line"><span class="line-number">4</span><span class="line-content"> <span
+                          class="code-keyword">public async</span> <span
+                          class="code-function">scheduleAppointment</span>(id: <span class="code-type">string</span>,
+                        time: <span class="code-type">string</span>) {</span></div>
+                    <div class="code-line"><span class="line-number">5</span><span class="line-content"> <span
+                          class="code-keyword">const</span> isAvailable = <span class="code-keyword">await</span> <span
+                          class="code-keyword">this</span>.<span class="code-function">checkSlots</span>(time);</span>
+                    </div>
+                    <div class="code-line"><span class="line-number">6</span><span class="line-content"> <span
+                          class="code-keyword">if</span> (!isAvailable) <span class="code-keyword">throw new</span>
+                        <span class="code-type">Error</span>(<span class="code-string">"Taken"</span>);</span></div>
+                    <div class="code-line"><span class="line-number">7</span><span class="line-content"> </span></div>
+                    <div class="code-line"><span class="line-number">8</span><span class="line-content"> <span
+                          class="code-keyword">const</span> receipt = <span class="code-keyword">await</span> <span
+                          class="code-keyword">this</span>.<span class="code-function">createRecord</span>(id);</span>
+                    </div>
+                    <div class="code-line"><span class="line-number">9</span><span class="line-content"> <span
+                          class="code-keyword">await</span> <span
+                          class="code-function">syncToLocalStorage</span>(receipt);</span></div>
+                    <div class="code-line"><span class="line-number">10</span><span class="line-content"> <span
+                          class="code-keyword">return</span> { status: <span class="code-number">200</span>, receipt
+                        };</span></div>
+                    <div class="code-line"><span class="line-number">11</span><span class="line-content"> }</span></div>
+                    <div class="code-line"><span class="line-number">12</span><span class="line-content">}</span></div>
+                  </div>
+
+                  <!-- File 3: CRMSystem.ts -->
+                  <div class="code-block" id="code-crm">
+                    <div class="code-line"><span class="line-number">1</span><span class="line-content"><span
+                          class="code-keyword">export class</span> <span class="code-type">ApexVisaCRM</span> {</span>
+                    </div>
+                    <div class="code-line"><span class="line-number">2</span><span class="line-content"> <span
+                          class="code-keyword">private</span> cases: <span class="code-type">any</span>[] = [];</span>
+                    </div>
+                    <div class="code-line"><span class="line-number">3</span><span class="line-content"></span></div>
+                    <div class="code-line"><span class="line-number">4</span><span class="line-content"> <span
+                          class="code-keyword">public</span> <span class="code-function">processInvoice</span>(caseId:
+                        <span class="code-type">string</span>, amount: <span class="code-type">number</span>) {</span>
+                    </div>
+                    <div class="code-line"><span class="line-number">5</span><span class="line-content"> <span
+                          class="code-keyword">const</span> target = <span class="code-keyword">this</span>.cases.<span
+                          class="code-function">find</span>(c => c.id === caseId);</span></div>
+                    <div class="code-line"><span class="line-number">6</span><span class="line-content"> <span
+                          class="code-keyword">if</span> (target) {</span></div>
+                    <div class="code-line"><span class="line-number">7</span><span class="line-content"> <span
+                          class="code-function">updateRevenueMetrics</span>(amount);</span></div>
+                    <div class="code-line"><span class="line-number">8</span><span class="line-content"> <span
+                          class="code-keyword">return</span> <span
+                          class="code-function">sendAutomatedReceipt</span>(target);</span></div>
+                    <div class="code-line"><span class="line-number">9</span><span class="line-content"> }</span></div>
+                    <div class="code-line"><span class="line-number">10</span><span class="line-content"> }</span></div>
+                    <div class="code-line"><span class="line-number">11</span><span class="line-content">}</span></div>
+                  </div>
+
+                </div>
+
+                <!-- Terminal bottom pane -->
+                <div class="ide-terminal">
+                  <div class="terminal-header">
+                    <span class="terminal-tab-active">Terminal</span>
+                    <span>Output</span>
+                    <span>Debug Console</span>
+                  </div>
+                  <div class="terminal-line"><span class="terminal-prompt">PD-Workstation$</span> <span
+                      id="ide-terminal-input">npm run deploy --optimize</span></div>
+                  <div class="terminal-line" id="terminal-log-1"></div>
+                  <div class="terminal-line" id="terminal-log-2"></div>
+                  <div class="terminal-line" id="terminal-log-3"></div>
+                  <div class="terminal-line"><span class="terminal-prompt">PD-Workstation$</span> <span
+                      class="terminal-cursor"></span></div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <!-- Floating Score Widget -->
+          <div class="ide-floating-widget widget-score" id="float-widget-score">
+            <div class="widget-score-circle">100</div>
+            <div>
+              <div class="widget-score-title">Lighthouse Score</div>
+              <div class="widget-score-desc">Performance Audit Verified</div>
+            </div>
+          </div>
+
+          <!-- Floating Branch Widget -->
+          <div class="ide-floating-widget widget-branch" id="float-widget-branch">
+            <span class="widget-branch-icon">➔</span>
+            <span>branch: main merged -> production</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Logo Marquee -->
+    <section class="marquee-section">
+      <div class="marquee-container">
+        <div class="marquee-content">
+          <span>HTML5 / CSS3</span>
+          <span>ES6+ JS</span>
+          <span>REST APIs</span>
+          <span>CRM Architectures</span>
+          <span>App Booking Systems</span>
+          <span>SaaS Dashboards</span>
+          <span>Performance Tuning</span>
+          <span>Responsive Engineering</span>
+          <span>Database Integrations</span>
+        </div>
+        <!-- Duplicated content for infinite looping -->
+        <div class="marquee-content" aria-hidden="true">
+          <span>HTML5 / CSS3</span>
+          <span>ES6+ JS</span>
+          <span>REST APIs</span>
+          <span>CRM Architectures</span>
+          <span>App Booking Systems</span>
+          <span>SaaS Dashboards</span>
+          <span>Performance Tuning</span>
+          <span>Responsive Engineering</span>
+          <span>Database Integrations</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies / Work Section -->
+    <section id="work">
+      <div class="ambient-light"
+        style="top: 800px; right: 5%; background: radial-gradient(circle, rgba(139, 92, 246, 0.12) 0%, transparent 70%);">
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Case Studies</span>
+          <h2 class="section-title">Interactive Digital Products</h2>
+          <p class="section-desc text-muted">
+            Rather than standard templates, I design bespoke technical architecture tailored to solve concrete business
+            bottlenecks.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+
+          <!-- Project 1: Booking Platform -->
+          <article class="case-study reveal" id="case-booking">
+            <div class="case-content">
+              <span class="case-num">Case Study 01</span>
+              <h3 class="case-title">Nexus Health Clinics Platform</h3>
+              <p class="case-description">
+                A custom multi-branch medical booking system built to replace slow legacy scheduling forms. Routes
+                patients from department selection to verified booking receipt in under 60 seconds.
+              </p>
+
+              <div class="problem-box">
+                <div class="problem-box-title">The Bottleneck</div>
+                <p>High booking bounce rates on mobile devices due to slow page load speeds and multi-page form
+                  complexity.</p>
+              </div>
+
+              <!-- Metrics -->
+              <div class="case-metrics">
+                <div class="metric-card">
+                  <div class="metric-num">&lt;60s</div>
+                  <div class="metric-lbl">Booking Speed</div>
+                </div>
+                <div class="metric-card">
+                  <div class="metric-num">99.2%</div>
+                  <div class="metric-lbl">Lighthouse score</div>
+                </div>
+                <div class="metric-card">
+                  <div class="metric-num">+140%</div>
+                  <div class="metric-lbl">Booking Volume</div>
+                </div>
+              </div>
+
+              <!-- Interactive Tabs -->
+              <div class="case-tabs">
+                <button class="tab-btn active" data-tab="features-p1">Features</button>
+                <button class="tab-btn" data-tab="tech-p1">Tech Specs</button>
+              </div>
+
+              <div class="tab-content">
+                <div class="tab-pane active" id="features-p1">
+                  <ul class="features-list">
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Voice-assisted clinical triage booking demo
+                    </li>
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Simulated branch calendar schedules & doctor lookup
+                    </li>
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Dynamic local storage synchronization for patient profiles
+                    </li>
+                  </ul>
+                </div>
+                <div class="tab-pane" id="tech-p1">
+                  <ul class="features-list">
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Semantic HTML5 elements & pure CSS structure
+                    </li>
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Vanilla ES6+ state management container logic
+                    </li>
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Zero external libraries for lighting-fast TTI (Time to Interactive)
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div>
+                <a href="1-booking/index.html" class="btn btn-primary magnetic" target="_blank">View Live Project</a>
+              </div>
+            </div>
+
+            <!-- Interactive Mockup (Booking Platform Simulator) -->
+            <div class="case-visual">
+              <div class="mockup-container">
+                <div class="mockup-header">
+                  <span class="dot-btn dot-btn-red"></span>
+                  <span class="dot-btn dot-btn-yellow"></span>
+                  <span class="dot-btn dot-btn-green"></span>
+                  <div class="mockup-address">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    nexushealth.org/booking
+                  </div>
+                </div>
+                <div class="mockup-screen">
+
+                  <!-- Booking Simulator Interface -->
+                  <div class="booking-sim" id="booking-simulator">
+                    <div class="booking-sim-title">Nexus Health Booking</div>
+                    <div class="booking-sim-subtitle">Interactive Wizard Sandbox</div>
+
+                    <div class="booking-sim-wizard">
+                      <!-- Step 1: Select Care -->
+                      <div class="sim-step active" data-step="1">
+                        <p style="font-size: 0.8rem; margin-bottom: 0.75rem; font-weight: 600;">1. Select Required Care
+                          Department:</p>
+                        <div class="sim-grid-options">
+                          <div class="sim-option-card selected" data-value="Cardiology">
+                            <div class="sim-option-title">Cardiology</div>
+                            <div class="sim-option-desc">MD Adrian Sterling</div>
+                          </div>
+                          <div class="sim-option-card" data-value="Dental Care">
+                            <div class="sim-option-title">Dental Care</div>
+                            <div class="sim-option-desc">Dr. Sarah Miller</div>
+                          </div>
+                          <div class="sim-option-card" data-value="Pediatrics">
+                            <div class="sim-option-title">Pediatrics</div>
+                            <div class="sim-option-desc">Dr. Clara Jones</div>
+                          </div>
+                          <div class="sim-option-card" data-value="Dermatology">
+                            <div class="sim-option-title">Dermatology</div>
+                            <div class="sim-option-desc">Dr. James Patel</div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Step 2: Choose Date -->
+                      <div class="sim-step" data-step="2">
+                        <p style="font-size: 0.8rem; margin-bottom: 0.75rem; font-weight: 600;">2. Select Live
+                          Appointment Date:</p>
+                        <div class="sim-calendar-grid">
+                          <div class="sim-calendar-day selected" data-day="Today">
+                            <div style="font-size: 0.55rem; color: var(--muted-text);">TODAY</div>
+                            <div style="font-weight: 800;">18</div>
+                          </div>
+                          <div class="sim-calendar-day" data-day="Tomorrow">
+                            <div style="font-size: 0.55rem; color: var(--muted-text);">FRI</div>
+                            <div style="font-weight: 800;">19</div>
+                          </div>
+                          <div class="sim-calendar-day" data-day="Saturday">
+                            <div style="font-size: 0.55rem; color: var(--muted-text);">SAT</div>
+                            <div style="font-weight: 800;">20</div>
+                          </div>
+                          <div class="sim-calendar-day" data-day="Monday">
+                            <div style="font-size: 0.55rem; color: var(--muted-text);">MON</div>
+                            <div style="font-weight: 800;">22</div>
+                          </div>
+                        </div>
+
+                        <div class="sim-slot-grid">
+                          <div class="sim-slot-btn selected" data-time="09:30 AM">09:30 AM</div>
+                          <div class="sim-slot-btn" data-time="11:15 AM">11:15 AM</div>
+                          <div class="sim-slot-btn" data-time="02:30 PM">02:30 PM</div>
+                        </div>
+                      </div>
+
+                      <!-- Step 3: Success -->
+                      <div class="sim-step" data-step="3">
+                        <div class="sim-success-view">
+                          <div class="sim-success-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                          </div>
+                          <h4>Appointment Confirmed</h4>
+                          <p id="sim-receipt-text">Cardiology on Today at 09:30 AM</p>
+                          <div
+                            style="font-size: 0.65rem; color: var(--muted-text); background: rgba(255, 255, 255, 0.02); padding: 0.5rem; border-radius: 8px; border: 1px dashed rgba(255, 255, 255, 0.05);">
+                            Patient profile saved to LocalStorage</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="sim-footer-nav">
+                      <button class="sim-btn-nav" id="sim-back" disabled>Back</button>
+                      <button class="sim-btn-nav sim-btn-nav-next" id="sim-next">Continue</button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: CRM Dashboard -->
+          <article class="case-study reveal" id="case-crm">
+            <div class="case-content">
+              <span class="case-num">Case Study 02</span>
+              <h3 class="case-title">Apex Immigration & Visa CRM</h3>
+              <p class="case-description">
+                A highly optimized Study Abroad agency portal replacing scattered spreadsheets. Centralizes student
+                files, billing ledgers, passport status tracks, and invoice automation in a sleek client portal.
+              </p>
+
+              <div class="problem-box"
+                style="background: rgba(6, 182, 212, 0.03); border-left: 3px solid var(--secondary-color);">
+                <div class="problem-box-title" style="color: var(--secondary-color);">The Bottleneck</div>
+                <p>Delays in student visa submissions because of manual follow-ups, document checking, and slow invoice
+                  generation pipelines.</p>
+              </div>
+
+              <!-- Metrics -->
+              <div class="case-metrics">
+                <div class="metric-card">
+                  <div class="metric-num">10k+</div>
+                  <div class="metric-lbl">Profiles Managed</div>
+                </div>
+                <div class="metric-card">
+                  <div class="metric-num">40%</div>
+                  <div class="metric-lbl">Faster submissions</div>
+                </div>
+                <div class="metric-card">
+                  <div class="metric-num">$180k</div>
+                  <div class="metric-lbl">Invoiced Monthly</div>
+                </div>
+              </div>
+
+              <!-- Interactive Tabs -->
+              <div class="case-tabs">
+                <button class="tab-btn active" data-tab="features-p2">Core Pipeline</button>
+                <button class="tab-btn" data-tab="tech-p2">Business Impact</button>
+              </div>
+
+              <div class="tab-content">
+                <div class="tab-pane active" id="features-p2">
+                  <ul class="features-list">
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Automated invoicing engine & invoice generator
+                    </li>
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Document verification checklists with upload queues
+                    </li>
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Visa application timeline tracks & state flags
+                    </li>
+                  </ul>
+                </div>
+                <div class="tab-pane" id="tech-p2">
+                  <ul class="features-list">
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Reduced overhead by automating invoice status updates
+                    </li>
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Eliminated lost application files via structured DB schemes
+                    </li>
+                    <li>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      Improved client confidence with clear dashboard timeline updates
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div>
+                <a href="2-crm/dashboard.html" class="btn btn-primary magnetic" target="_blank">Open App Dashboard</a>
+              </div>
+            </div>
+
+            <!-- Project Mockup (CRM Mock Display) -->
+            <div class="case-visual">
+              <div class="mockup-container">
+                <div class="mockup-header">
+                  <span class="dot-btn dot-btn-red"></span>
+                  <span class="dot-btn dot-btn-yellow"></span>
+                  <span class="dot-btn dot-btn-green"></span>
+                  <div class="mockup-address">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    crm.apexvisa.com/dashboard
+                  </div>
+                </div>
+                <div class="mockup-screen">
+
+                  <!-- CRM Simulator Dashboard -->
+                  <div class="crm-mock" id="crm-simulator">
+                    <div class="crm-sidebar">
+                      <div class="crm-sidebar-logo">A</div>
+                      <svg class="crm-sidebar-icon active" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                      </svg>
+                      <svg class="crm-sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                      </svg>
+                      <svg class="crm-sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                      </svg>
+                    </div>
+                    <div class="crm-main">
+                      <div class="crm-nav">
+                        <span class="crm-nav-title">Applicant Pipeline</span>
+                        <span
+                          style="font-size: 0.65rem; color: var(--muted-text); background: rgba(255, 255, 255, 0.05); padding: 0.25rem 0.5rem; border-radius: 6px;">Staff
+                          Portal</span>
+                      </div>
+
+                      <div class="crm-stats-grid">
+                        <div class="crm-stat-card">
+                          <div class="crm-stat-lbl">Active Cases</div>
+                          <div class="crm-stat-val">120</div>
+                        </div>
+                        <div class="crm-stat-card">
+                          <div class="crm-stat-lbl">Success Rate</div>
+                          <div class="crm-stat-val">97.8%</div>
+                        </div>
+                        <div class="crm-stat-card">
+                          <div class="crm-stat-lbl">Invoiced Today</div>
+                          <div class="crm-stat-val" id="crm-invoiced-val">$4,250</div>
+                        </div>
+                      </div>
+
+                      <div class="crm-leads-section">
+                        <div class="crm-leads-hdr">Active Applications</div>
+
+                        <div class="crm-lead-row" id="lead-1">
+                          <div>
+                            <span class="lead-name">Maya Collins</span>
+                            <span class="lead-country"> (Canada Visa)</span>
+                          </div>
+                          <span class="lead-status approved">Approved</span>
+                        </div>
+                        <div class="crm-lead-row" id="lead-2">
+                          <div>
+                            <span class="lead-name">Alexander Wu</span>
+                            <span class="lead-country"> (UK Student)</span>
+                          </div>
+                          <span class="lead-status review">In Review</span>
+                        </div>
+                        <div class="crm-lead-row" id="lead-3">
+                          <div>
+                            <span class="lead-name">Sophia Martinez</span>
+                            <span class="lead-country"> (USA F-1)</span>
+                          </div>
+                          <span class="lead-status new">New Case</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="ambient-light"
+        style="bottom: 1000px; left: 5%; background: radial-gradient(circle, rgba(6, 182, 212, 0.12) 0%, transparent 70%);">
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Expertise</span>
+          <h2 class="section-title">High-Converting Solutions</h2>
+          <p class="section-desc text-muted">
+            From single conversion-optimized landing pages to complex corporate software suites, I focus on performance
+            metrics that move the needle.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card reveal">
+            <div class="service-card-border"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h3 class="service-title">Website Development</h3>
+              <p class="service-desc text-muted">Premium bespoke landing pages and company websites with high
+                performance scores and search optimization.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="service-card reveal" style="transition-delay: 100ms;">
+            <div class="service-card-border"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">CRM Development</h3>
+              <p class="service-desc text-muted">Bespoke customer relationship management systems built to structure
+                user workflows and pipeline trackers.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="service-card reveal" style="transition-delay: 200ms;">
+            <div class="service-card-border"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </div>
+              <h3 class="service-title">Dashboard Development</h3>
+              <p class="service-desc text-muted">Information-rich interactive dashboards tracking business key
+                performance indicators, tables, and metrics.</p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="service-card reveal">
+            <div class="service-card-border"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <h3 class="service-title">Business Automation</h3>
+              <p class="service-desc text-muted">Eliminate manual operations with scheduling engines, automated
+                notifications, and billing triggers.</p>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="service-card reveal" style="transition-delay: 100ms;">
+            <div class="service-card-border"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+              </div>
+              <h3 class="service-title">Landing Pages</h3>
+              <p class="service-desc text-muted">High-converting marketing interfaces utilizing persuasive structures,
+                copy alignments, and loading speeds.</p>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="service-card reveal" style="transition-delay: 200ms;">
+            <div class="service-card-border"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">Admin Panels</h3>
+              <p class="service-desc text-muted">Internal database utilities to secure and manage client lists, verify
+                records, and oversee staff workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Workflow</span>
+          <h2 class="section-title">The Engineering Blueprint</h2>
+          <p class="section-desc text-muted">
+            Building software requires a predictable blueprint. I structure client projects around six core milestones.
+          </p>
+        </div>
+
+        <!-- Animated Steps -->
+        <div class="process-timeline reveal">
+          <div class="process-step active" data-step="1">
+            <div class="process-dot">01</div>
+            <div class="process-name">Discovery</div>
+          </div>
+          <div class="process-step" data-step="2">
+            <div class="process-dot">02</div>
+            <div class="process-name">Planning</div>
+          </div>
+          <div class="process-step" data-step="3">
+            <div class="process-dot">03</div>
+            <div class="process-name">Design</div>
+          </div>
+          <div class="process-step" data-step="4">
+            <div class="process-dot">04</div>
+            <div class="process-name">Development</div>
+          </div>
+          <div class="process-step" data-step="5">
+            <div class="process-dot">05</div>
+            <div class="process-name">Testing</div>
+          </div>
+          <div class="process-step" data-step="6">
+            <div class="process-dot">06</div>
+            <div class="process-name">Launch</div>
+          </div>
+        </div>
+
+        <!-- Interactive detail container -->
+        <div class="process-details-container reveal">
+
+          <div class="process-pane active" id="process-pane-1">
+            <div>
+              <h3>01. Discovery & Strategy</h3>
+              <p>Before writing code, we align on concrete target milestones. We trace competitor architectures, map out
+                user landing paths, establish business conversion targets, and specify core software requirements to
+                ensure absolute clarity.</p>
+            </div>
+            <div class="process-deliverables">
+              <div class="process-deliv-title">Deliverables</div>
+              <ul class="process-deliv-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Competitor benchmark outline
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  User conversion funnel specs
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Budget & timeline projection
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="process-pane" id="process-pane-2">
+            <div>
+              <h3>02. Technical Planning</h3>
+              <p>We detail application database structures, UI workflow diagrams, page hierarchy layouts, and specific
+                code architectures. Designing a clear backend map eliminates costly changes down the road.</p>
+            </div>
+            <div class="process-deliverables">
+              <div class="process-deliv-title">Deliverables</div>
+              <ul class="process-deliv-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  System database relationship diagrams
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  UX flow charts & wireframe diagrams
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Technical stack specifications sheet
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="process-pane" id="process-pane-3">
+            <div>
+              <h3>03. Visual Design System</h3>
+              <p>I structure a clean, premium Figma visual design system including harmonious color tables, modern
+                typography weights, responsive grids, buttons, hover states, and complete layout prototypes for user
+                preview.</p>
+            </div>
+            <div class="process-deliverables">
+              <div class="process-deliv-title">Deliverables</div>
+              <ul class="process-deliv-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  High-fidelity desktop/mobile mockups
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Figma design tokens & style variables
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Interactive prototype links for review
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="process-pane" id="process-pane-4">
+            <div>
+              <h3>04. High-Performance Coding</h3>
+              <p>The layout translates into clean, modular, and optimized source code. Adhering to standards guarantees
+                search visibility, fast Time-to-Interactive metrics, and solid code scalability.</p>
+            </div>
+            <div class="process-deliverables">
+              <div class="process-deliv-title">Deliverables</div>
+              <ul class="process-deliv-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Semantic SEO-friendly HTML5 files
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Mobile-first responsive CSS grids & layouts
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Clean modular Vanilla JS code
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="process-pane" id="process-pane-5">
+            <div>
+              <h3>05. Rigorous Testing</h3>
+              <p>We execute multi-viewport testing, keyboard accessibility validation, search performance checks, form
+                error evaluations, and Lighthouse audit validation to secure scores above 90.</p>
+            </div>
+            <div class="process-deliverables">
+              <div class="process-deliv-title">Deliverables</div>
+              <ul class="process-deliv-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Cross-browser compatibility reports
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Lighthouse performance audit checks
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Form input edge case tests
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="process-pane" id="process-pane-6">
+            <div>
+              <h3>06. Deployment & Launch</h3>
+              <p>We configure global CDN hosting, link domain settings, verify security certificates, and transfer
+                ownership files to secure a smooth transition.</p>
+            </div>
+            <div class="process-deliverables">
+              <div class="process-deliv-title">Deliverables</div>
+              <ul class="process-deliv-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Live domain settings configuration
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  SSL security setup setup
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Document files hand-off folder
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <div>
+            <span class="section-tag">Get in Touch</span>
+            <h2 class="section-title" style="text-align: left; margin: 0 0 1.5rem 0;">Let's Build Something Premium</h2>
+            <p>Have a custom CRM pipeline, high-converting dashboard, or landing page request? Reach out to align on
+              your system specs.</p>
+          </div>
+
+          <div class="availability-card">
+            <div class="avail-header">
+              <span class="avail-dot"></span>
+              <span class="avail-status">Available for Select Projects</span>
+            </div>
+            <div class="timezone-info">
+              <div>Active Timezone</div>
+              <div class="timezone-val">IST / GMT+5:30</div>
+            </div>
+            <div class="timezone-info" style="border-top: none; padding-top: 0;">
+              <div>Current Local Time</div>
+              <div class="timezone-val" id="local-clock">07:30 PM</div>
+            </div>
+          </div>
+
+          <div class="contact-methods">
+            <a href="mailto:parthdasalaniya123@gmail.com" class="contact-method-card">
+              <div class="contact-method-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-method-lbl">Email Inquiry</div>
+                <div class="contact-method-val">parthdasalaniya123@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://wa.me/917622827053" class="contact-method-card" target="_blank">
+              <div class="contact-method-icon" style="color: #22c55e; background: rgba(34, 197, 94, 0.08);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-method-lbl">WhatsApp Direct</div>
+                <div class="contact-method-val">+91 76228 27053</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal" style="transition-delay: 100ms;">
+          <div class="form-title">Send a Message</div>
+          <form class="contact-form" id="contact-form-element" action="#" method="POST">
+            <div class="form-group">
+              <input type="text" id="form-name" class="form-input" placeholder=" " required>
+              <label for="form-name" class="form-label">Full Name</label>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="form-email" class="form-input" placeholder=" " required>
+              <label for="form-email" class="form-label">Email Address</label>
+            </div>
+
+            <div class="form-group">
+              <input type="text" id="form-subject" class="form-input" placeholder=" " required>
+              <label for="form-subject" class="form-label">Project Type (e.g. Booking, CRM)</label>
+            </div>
+
+            <div class="form-group">
+              <textarea id="form-message" class="form-input" placeholder=" " required></textarea>
+              <label for="form-message" class="form-label">Project Details & Requirements</label>
+            </div>
+
+            <div class="form-status" id="form-status-msg"></div>
+
+            <button type="submit" class="btn btn-primary magnetic" style="width: 100%;">
+              Send Message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="ambient-light"
+      style="bottom: -200px; right: 10%; background: radial-gradient(circle, rgba(99, 102, 241, 0.12) 0%, transparent 70%);">
+    </div>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-col">
+          <a href="#" class="footer-logo">
+            PD<span class="logo-dot"></span>
+          </a>
+          <p class="footer-brand-desc">
+            Engineering premium framework-free digital solutions. Specializing in automated booking engines, custom
+            dashboards, and client CRM systems optimized for business revenue.
+          </p>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-col">
+          <span class="footer-col-title">Sitemap</span>
+          <ul class="footer-col-links">
+            <li><a href="#work">Work / Case Studies</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Process & Workflow</a></li>
+            <li><a href="#contact">Start a Project</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services -->
+        <div class="footer-col">
+          <span class="footer-col-title">Bespoke Products</span>
+          <ul class="footer-col-links">
+            <li><a href="#services">Website Development</a></li>
+            <li><a href="#services">CRM Architectures</a></li>
+            <li><a href="#services">SaaS Dashboards</a></li>
+            <li><a href="#services">Business Automations</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Connect -->
+        <div class="footer-col">
+          <span class="footer-col-title">Connect</span>
+          <ul class="footer-col-links">
+            <li><a href="mailto:parthdasalaniya123@gmail.com">Email Inquiry</a></li>
+            <li><a href="https://wa.me/917622827053" target="_blank">WhatsApp Direct</a></li>
+            <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+            <li><a href="https://github.com" target="_blank">GitHub Profile</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Parth Dasalaniya. Built with pure HTML/CSS/JS. All rights reserved.</p>
+        <div class="footer-status">
+          <span class="footer-status-dot"></span>
+          All Systems Operational
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
